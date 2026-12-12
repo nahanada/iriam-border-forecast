@@ -29,7 +29,7 @@ IRIAM のランクボーダーを、今日から 1 週間先まで予測する�
 
 ## データ提供
 
-ボーダーの数値は [なまずつーるず ボーダー集計](https://namazu-tools.net/border-guardian/) に登録されたデータを利用しています。
+ボーダーの数値は [なまずつーるず ボーダー集計](https://namazu-tools.net/border-guardian/) に登録されたデータを利用しています。値がない日は [配信羅針盤 Tools みんなのボーダー](https://iriam.tools/app/tools/border/) の値で補っています。
 本サイトは IRIAM 公式のものではありません。
 
 &copy; はなだツール
